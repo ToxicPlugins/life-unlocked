@@ -1,0 +1,13 @@
+{
+  "name": "life-unlocked",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Life Unlocked – Nederlandstalige levenssimulator (PWA)",
+  "scripts": {
+    "test": "node --test tests/*.test.mjs",
+    "serve": "node tools/serve.mjs",
+    "icons": "node tools/make-icons.mjs",
+    "ui-test": "node tests/ui/ui-smoke.mjs"
+  }
+}
